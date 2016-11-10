@@ -6,7 +6,7 @@ On Tomcat start, Tomcat will extract all WARs in its 'webapps'. On servlet start
 
 # Configuring Shiro
 
-To use Wargamescoring/WGS-Server, you'll need to specify a CredentialsMatcher, Realm, and SecurityManager. Here's an example configuration:
+To use WarGameScoring/WGS-Server, you'll need to specify a CredentialsMatcher, Realm, and SecurityManager. Here's an example configuration:
 
     credMatcher = bb.rackmesa.wargamescoring.PBKDF2CredentialsMatcher
 
