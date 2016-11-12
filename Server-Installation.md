@@ -8,16 +8,25 @@ On Tomcat start, Tomcat will extract all WARs in its 'webapps'. On servlet start
 
 To use WarGameScoring/WGS-Server, you'll need to specify a CredentialsMatcher, Realm, and SecurityManager. Here's an example configuration:
 
-    credMatcher = bb.rackmesa.wargamescoring.PBKDF2CredentialsMatcher
+    secMan = bb.rackmesa.wargamescoring.ConfigurableSecurityManager
+    config = bb.rackmesa.wargamescoring.Configuration
+
+    # If you don't specify a driver, WGS will attempt to register the MySQL JDBC driver.
+    #driver = com.mysql.cj.jdbc.Driver
+    #config.jdbcDriver = $driver
+
+    # You can also change other configurations like PBKDF2's or the deposit window.
+    #config.pbkdf2Iterations = 4096
+    secMan.configuration = $config
 
     realm = bb.rackmesa.wargamescoring.SimpleDBRealm
-    realm.connectionString = jdbc:mysql:MYSQL_CONNECTION_STRING_HERE
+    realm.connectionString = jdbc:JDBC_CONNECTION_STRING
+    credMatcher = bb.rackmesa.wargamescoring.PBKDF2CredentialsMatcher
     realm.credentialsMatcher = $credMatcher
-    secMan = org.apache.shiro.mgt.DefaultSecurityManager
     secMan.realm = $realm
 
-    filter = org.apache.shiro.web.filter.authc.PassThruAuthenticationFilter
-    filter.loginUrl = /auth/login
+    # This overrides Shiro's default security manager and is needed if you use ConfigurableSecurityManager.
+    secMan.shiroOverride = true;
 
 # Installing the Database
 Install the database server of your choice with the server type, database name, user, and password you used in the Shiro configuration. Run the main library (WarGameScoring) from the command-line with the argument "install" to create the tables in the database you specified.
