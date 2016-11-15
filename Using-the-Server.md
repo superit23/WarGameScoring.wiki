@@ -68,8 +68,8 @@ Function: Creates a coin
 ### GET /coin
 Requires Auth: Yes  
 Authorization: Authenticated Users  
-Parameters: none 
-Returns: ArrayList<Coin>  
+Parameters: none  
+Returns: ArrayList of Coin  
 Function: Retrieves all coins for the calling user  
 
 
