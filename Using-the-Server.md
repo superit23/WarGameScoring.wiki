@@ -7,6 +7,7 @@ I.E.
 
     Cookie: JSESSIONID=JSESSION_VARIABLE_FROM_LOGIN
 
+---
 ## Login API
 The login API manages the authentication and deauthentication of a session.
 
@@ -24,6 +25,7 @@ Parameters: none
 Returns: nothing  
 Function: Deauthenticates a user  
 
+---
 ## User API
 The user API allows for the creation, retrieval, updating, and deletion of users.
 
@@ -55,6 +57,7 @@ Parameters: username
 Returns: nothing  
 Function: Deletes a user  
 
+---
 ## Coin API
 The coin API allows for the creation, retrieval, deletion, and depositing of coins.
 
