@@ -30,3 +30,9 @@ To use WarGameScoring/WGS-Server, you'll need to specify a CredentialsMatcher, R
 
 # Installing the Database
 Install the database server of your choice with the server type, database name, user, and password you used in the Shiro configuration. Run the main library (WarGameScoring) from the command-line with the argument "install" to create the tables in the database you specified.
+
+
+# Default Credentials
+The default credentials are
+
+    admin:admin
