@@ -12,8 +12,8 @@ To use WarGameScoring/WGS-Server, you'll need to specify a CredentialsMatcher, R
     config = bb.rackmesa.wargamescoring.Configuration
 
     # If you don't specify a driver, WGS will attempt to register the MySQL JDBC driver.
-    #driver = com.mysql.cj.jdbc.Driver
-    #config.jdbcDriver = $driver
+    driver = com.mysql.cj.jdbc.Driver
+    config.jdbcDriver = $driver
 
     # You can also change other configurations like PBKDF2's or the deposit window.
     #config.pbkdf2Iterations = 4096
