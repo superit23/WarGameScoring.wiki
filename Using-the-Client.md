@@ -1,3 +1,2 @@
-# Setup
 # Command-line interface
 The client .jar is executable and can be started from java. After starting the program type in help to get a list of commands that the client supports. If you need more information on a specific command type in help and then the command name to get a help page. The each command supports a quick version and an interactive version. The interactive mode will ask the user to type in each of the fields while in the quick mode the user will type in the command name followed by each of the fields in an order specified by the commands help. 
